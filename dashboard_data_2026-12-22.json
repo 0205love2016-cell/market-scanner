@@ -1,0 +1,15 @@
+{
+  "scan_date": "2026-12-22",
+  "scan_timestamp": "2026-12-22T18:02:08.998261",
+  "total_scanned": 2821,
+  "stage1_count": 200,
+  "stage2_count": 0,
+  "stage3_count": 0,
+  "stocks": [],
+  "ai_reports": [],
+  "available_dates": [
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-18"
+  ]
+}
